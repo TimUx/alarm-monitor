@@ -86,7 +86,8 @@ prompt_value IMAP_PORT           "IMAP-Port"                            "993" "f
 prompt_value IMAP_USER           "IMAP-Benutzername"                   ""  "false"
 prompt_value IMAP_PASSWORD       "IMAP-Passwort"                       ""  "true"
 prompt_value IMAP_FOLDER         "IMAP-Ordner"                         "INBOX" "false"
-prompt_value MONITOR_API_KEY     "ALARM_MAIL_MONITOR_API_KEY (wie API_KEY oben)" "$(openssl rand -hex 32)" "true"
+# Muss dem Dashboard-Schlüssel entsprechen, sonst lehnt POST /api/alarm die Alarme ab.
+prompt_value MONITOR_API_KEY     "ALARM_MAIL_MONITOR_API_KEY (Enter = API_KEY von oben)" "${API_KEY}" "true"
 
 echo ""
 info "Konfiguration erfasst. Setup wird gestartet..."
