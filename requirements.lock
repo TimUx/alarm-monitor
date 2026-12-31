@@ -41,7 +41,7 @@ ordered-set==4.1.0
     # via flask-limiter
 packaging==26.0
     # via limits
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via -r requirements.txt
 python-json-logger==4.2.0
     # via -r requirements.txt
